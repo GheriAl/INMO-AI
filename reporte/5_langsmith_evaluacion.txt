@@ -1,0 +1,3 @@
+Resultados del Colab original, conjunto inmo-ai-4-4-casos
+antes-d3da9313: 6/9
+despues-b34fe28c: 9/9
