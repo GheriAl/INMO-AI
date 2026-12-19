@@ -1,0 +1,6 @@
+GEMINI_API_KEY=
+GEMINI_MODEL=gemini-3.1-flash-lite
+# Opcional: trazas en LangSmith
+LANGSMITH_TRACING=false
+LANGSMITH_API_KEY=
+LANGSMITH_PROJECT=inmo-ai-4-4
